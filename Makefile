@@ -3,7 +3,7 @@ LD := ld.lld
 
 CFLAGS := --target=x86_64-unknown-none-elf \
           -std=c11 -ffreestanding -fno-stack-protector \
-          -fno-pic -fno-pie -mno-red-zone -mcmodel=kernel \
+          -fno-pic -fno-pie -mno-red-zone -mcmodel=small \
           -Wall -Wextra -Werror -O2
 
 LDFLAGS := -nostdlib -static -T linker.ld
